@@ -1,4 +1,4 @@
-Question1 Solution:
+//Question1 Solution:
 
 public String truncate(String OrderDetails,int maxLength)
 	{
